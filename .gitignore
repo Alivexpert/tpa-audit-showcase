@@ -1,0 +1,8 @@
+# Nothing sensitive should ever live here — this is a public, sanitized repo.
+.env
+*.env
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
