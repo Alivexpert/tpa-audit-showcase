@@ -1,21 +1,38 @@
 MIT License
 
-Copyright (c) 2026 Ashutosh Sonawane
+Copyright (c) 2026 Ashutosh Sonawane. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This repository contains a demonstration of a proprietary product
+(the "Demo"). The Demo is provided solely for evaluation.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+PERMITTED
+You may view the Demo and run it for the sole purpose of evaluating it.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+NOT PERMITTED
+Without prior written permission from the copyright holder, you may not:
+1. Copy, modify, or create derivative works of the Demo.
+2. Distribute, publish, sublicense, sell, or host the Demo or any part of it.
+3. Use the Demo or any part of it in a commercial product or service.
+4. Reverse engineer, decompile, or extract source code, models, prompts,
+   data, or designs from the Demo.
+5. Use the Demo or its outputs to build, train, or benchmark a competing
+   product or service.
+
+OWNERSHIP
+All rights, title, and interest in the Demo, including all underlying
+source code not included in this repository, remain with the copyright
+holder. No license is granted to any code or materials not contained in
+this repository. No rights are granted by implication or estoppel.
+
+TERMINATION
+This license terminates automatically if you breach any of its terms.
+
+DISCLAIMER
+THE DEMO IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE DEMO OR THE USE OR OTHER DEALINGS IN THE DEMO.
+
+For licensing or permission requests, contact:ashutosh31892@gmail.com
